@@ -3,7 +3,7 @@
 
   <p>
     <a href="https://www.linkedin.com/in/bharath-kumar-181316296/">LinkedIn</a> ·
-    <a href="https://parakandlabharath.github.io/bharath-portfolio/">Portfolio</a> ·
+    <a href="https://parakandla-bharath-portflio.vercel.app/">Portfolio</a> ·
     <a href="mailto:parakandlabharath@gmail.com">Email</a> ·
     <a href="https://github.com/parakandlabharath?tab=repositories">Repositories</a>
   </p>
@@ -206,7 +206,7 @@ I'm open to connecting with developers, sharing ideas, and exploring entry-level
     <td align="center" width="25%">
       <b>🌐 Portfolio</b><br/>
       <sub>Selected work & contact details</sub><br/><br/>
-      <a href="https://parakandlabharath.github.io/bharath-portfolio/">Visit my website →</a>
+      <a href="https://parakandla-bharath-portflio.vercel.app/">Visit my website →</a>
     </td>
   </tr>
 </table>
